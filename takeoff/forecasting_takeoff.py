@@ -443,7 +443,7 @@ def create_phase_duration_plot(all_milestone_dates: list[list[datetime]], config
     ax_box.set_yscale('log')
     
     # Create box plot with custom whiskers at 90th percentile
-    bp = ax_box.boxplot(phase_durations, labels=phase_names, patch_artist=True, 
+    bp = ax_box.boxplot(phase_durations, tick_labels=phase_names, patch_artist=True, 
                         whis=(10, 90))  # Set whiskers at 10th and 90th percentiles
     
     # Add color to boxes
